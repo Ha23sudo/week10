@@ -10,7 +10,7 @@ button=tk.Button(root,text="Click Me",font=("Arial", 14),command=lambda: label.c
 button.pack(pady=10)
 
 tk.Button(root, text="Exit", font=("Arial", 14), command=root.destroy).pack(pady=10)
-
+tk.Label(root, text="This is a simple GUI application.", font=("Arial", 12)).pack(pady=10)
 
 
 
